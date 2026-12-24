@@ -1,0 +1,1968 @@
+{
+ "apps": [
+  {
+   "audience": "国产手机用户，想清预装又怕删错的人",
+   "category": "系统工具",
+   "caution": "卸输入法、浏览器、桌面、拨号前先装好替代应用；别卸区不要动。",
+   "collect": "不收集。不联网上报；上报系统清单和错误日志都需你主动同意后用自己邮箱发送。",
+   "desc": "807项国产手机预装全说明：干啥的、收集什么、卸了有什么影响，带后台运行标注和本机实测耗电，免Root清理遥测和广告组件。卸不卸你自己判断。",
+   "downloadUrl": "https://github.com/ahdsx/mi-preinstall-cleaner/releases/download/v3.5/mi-preinstall-cleaner-v3.5.apk",
+   "downloads": 556,
+   "featured": true,
+   "icon": "卸",
+   "id": "cleaner",
+   "name": "国产遥测卸载器",
+   "official": true,
+   "permissions": [
+    {
+     "ifNot": "无法卸载，只能看清单说明",
+     "name": "Shizuku/Dhizuku授权",
+     "why": "借系统调试权限卸载预装组件"
+    },
+    {
+     "ifNot": "清单无法标记已安装/已卸载",
+     "name": "查看已安装应用",
+     "why": "扫描手机里装了哪些预装组件"
+    }
+   ],
+   "pkg": "com.xiaomi.cleaner",
+   "sha256": "d0d0452220b778008c6165e71ab7df61fb4915cbdd5e666750f8b491de716b5a",
+   "size": 7216811,
+   "source": "赵巡ahdsx出品，GitHub ahdsx/mi-preinstall-cleaner 官方Release v3.5，MIT开源（基于Eynnzerr的TelemetryCleaner）",
+   "version": "3.5",
+   "versionCode": 37
+  },
+  {
+   "audience": "要用免Root系统工具的人，装遥测卸载器必备",
+   "category": "系统工具",
+   "caution": "只给信得过的应用授权；小米需同时开USB调试和USB调试（安全设置）。",
+   "collect": "不收集用户数据，开源可查。",
+   "desc": "免Root给应用授予系统级权限的桥梁。遥测卸载器等工具靠它干活。通过无线调试配对启动，重启后需重新启动。",
+   "downloadUrl": "https://github.com/RikkaApps/Shizuku/releases/download/v13.6.0/shizuku-v13.6.0.r1086.2650830c-release.apk",
+   "downloads": 4537295,
+   "featured": true,
+   "icon": "S",
+   "id": "shizuku",
+   "name": "Shizuku",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "服务起不来，依赖它的应用无法授权",
+     "name": "无线调试配对",
+     "why": "借ADB调试身份运行服务"
+    },
+    {
+     "ifNot": "看不到运行状态提示，功能不受影响",
+     "name": "通知",
+     "why": "显示服务运行状态"
+    }
+   ],
+   "pkg": "moe.shizuku.privileged.api",
+   "sha256": "6e273ab0e991c4e79bc8b1bbb9b9dd739ccac1a8712a541a214078886b7b790f",
+   "size": 2571773,
+   "source": "RikkaApps/Shizuku 官方Release v13.6.0，Apache-2.0开源",
+   "version": "13.6.0",
+   "versionCode": 1086
+  },
+  {
+   "audience": "嫌Shizuku重启要重新配对的人",
+   "category": "系统工具",
+   "caution": "激活设备管理员步骤较繁，卸载前需先停用；新手优先用Shizuku。",
+   "collect": "不收集用户数据，开源可查。",
+   "desc": "借设备管理员（Device Owner）身份给应用系统权限，重启后不用重新配对，是Shizuku的补充方案。",
+   "downloadUrl": "https://github.com/iamr0s/Dhizuku/releases/download/v2.13.1/Dhizuku_v2.13.1.apk",
+   "downloads": 29651,
+   "featured": false,
+   "icon": "D",
+   "id": "dhizuku",
+   "name": "Dhizuku",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "服务无法运行",
+     "name": "设备管理员激活",
+     "why": "以设备所有者身份运行服务"
+    },
+    {
+     "ifNot": "无状态提示",
+     "name": "通知",
+     "why": "显示运行状态"
+    }
+   ],
+   "pkg": "com.rosan.dhizuku",
+   "sha256": "",
+   "size": 3241511,
+   "source": "iamr0s/Dhizuku 官方Release v2.13.1，开源",
+   "version": "2.13.1",
+   "versionCode": 0
+  },
+  {
+   "audience": "经常装APK、想看清再装的人",
+   "category": "系统工具",
+   "caution": "静默安装前自己确认来源。",
+   "collect": "不收集用户数据，开源可查。online版含在线规则更新。",
+   "desc": "增强版应用安装器：看清安装包信息、权限、签名再装，可配合Shizuku静默安装，防装错版本。",
+   "downloadUrl": "https://github.com/wxxsfxyzm/InstallerX-Revived/releases/download/26.09/InstallerX-Revived-online-26.09.apk",
+   "downloads": 103585,
+   "featured": false,
+   "icon": "装",
+   "id": "installerx",
+   "name": "安装狮 InstallerX",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "只能看包信息，不能安装",
+     "name": "安装应用",
+     "why": "代替系统安装器装APK"
+    },
+    {
+     "ifNot": "走系统安装器逐个确认",
+     "name": "Shizuku授权（可选）",
+     "why": "静默安装、降级安装"
+    }
+   ],
+   "pkg": "com.rosan.installer.x.revived",
+   "sha256": "",
+   "size": 6058248,
+   "source": "wxxsfxyzm/InstallerX-Revived 官方Release 26.09，开源",
+   "version": "26.09",
+   "versionCode": 0
+  },
+  {
+   "audience": "开源应用装得多、想统一管更新的人",
+   "category": "系统工具",
+   "caution": "它不审核应用安全性，只管更新；来源自己把关。本店应用已审核，可放心对照。",
+   "collect": "不收集。只访问你添加的应用源地址。",
+   "desc": "直接从GitHub等源头追踪应用更新，有新版提醒你下载。适合装了很多开源应用的人。",
+   "downloadUrl": "https://github.com/ImranR98/Obtainium/releases/download/v1.7.6/app-arm64-v8a-release.apk",
+   "downloads": 138766,
+   "featured": false,
+   "icon": "更",
+   "id": "obtainium",
+   "name": "Obtainium",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "无法查更新",
+     "name": "联网",
+     "why": "检查各应用源头有没有新版"
+    },
+    {
+     "ifNot": "只能提醒，不能装",
+     "name": "安装应用",
+     "why": "下载后调起安装"
+    },
+    {
+     "ifNot": "需手动打开看",
+     "name": "通知",
+     "why": "新版提醒"
+    }
+   ],
+   "pkg": "dev.imranr.obtainium",
+   "sha256": "",
+   "size": 34351790,
+   "source": "ImranR98/Obtainium 官方Release v1.7.6 arm64版，GPL开源",
+   "version": "1.7.6",
+   "versionCode": 0
+  },
+  {
+   "audience": "经常手机电脑传照片文件的人",
+   "category": "日常应用",
+   "caution": "只接受自己设备的传输请求，陌生设备请求不要点接受。",
+   "collect": "不收集。文件只在局域网内直传，不经服务器。",
+   "desc": "同一WiFi下手机电脑互传文件，不用流量、不用注册、不用数据线。跨安卓/苹果/Windows/Mac。",
+   "downloadUrl": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-arm64v8.apk",
+   "downloads": 89705,
+   "featured": true,
+   "icon": "传",
+   "id": "localsend",
+   "name": "LocalSend 局域网传文件",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "无法发现设备",
+     "name": "联网/局域网",
+     "why": "发现并连接同网设备传文件"
+    },
+    {
+     "ifNot": "只能传应用内选中的文件",
+     "name": "存储/相册",
+     "why": "读取要发送的文件、保存收到的文件"
+    }
+   ],
+   "pkg": "org.localsend.localsend_app",
+   "sha256": "",
+   "size": 46890169,
+   "source": "localsend/localsend 官方Release v1.19.1 arm64版，Apache-2.0开源",
+   "version": "1.19.1",
+   "versionCode": 0
+  },
+  {
+   "audience": "看漫画的人",
+   "category": "影音阅读",
+   "caution": "只添加可信的漫画源，版权内容自行判断。",
+   "collect": "不收集，书架和进度存本地。",
+   "desc": "开源漫画阅读器，本地漫画和在线源都支持，阅读体验好、无广告。源需自己添加。",
+   "downloadUrl": "https://github.com/mihonapp/mihon/releases/download/v0.21.3/mihon-arm64-v8a-v0.21.3.apk",
+   "downloads": 1027478,
+   "featured": false,
+   "icon": "漫",
+   "id": "mihon",
+   "name": "Mihon 漫画阅读",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "只能看本地漫画",
+     "name": "联网",
+     "why": "加载在线漫画源"
+    },
+    {
+     "ifNot": "无法导入本地文件",
+     "name": "存储",
+     "why": "本地漫画和下载缓存"
+    }
+   ],
+   "pkg": "app.mihon",
+   "sha256": "",
+   "size": 27755052,
+   "source": "mihonapp/mihon 官方Release v0.21.3 arm64版，Apache-2.0开源",
+   "version": "0.21.3",
+   "versionCode": 0
+  },
+  {
+   "audience": "受够厂商相册广告和云推销的人",
+   "category": "日常应用",
+   "caution": "删除照片前确认回收站设置，避免误删。",
+   "collect": "不收集，照片只在本机。",
+   "desc": "干净的开源相册：看图、整理、简单编辑，无广告无云同步强推，替代臃肿的厂商相册。",
+   "downloadUrl": "https://github.com/FossifyOrg/Gallery/releases/download/1.14.3/gallery-52-foss-arm64-v8a-release.apk",
+   "downloads": 33805,
+   "featured": false,
+   "icon": "图",
+   "id": "fossify-gallery",
+   "name": "Fossify 相册",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "看不到照片，这是相册的本职权限",
+     "name": "相册/存储",
+     "why": "读取和整理照片视频"
+    }
+   ],
+   "pkg": "org.fossify.gallery",
+   "sha256": "",
+   "size": 17488062,
+   "source": "FossifyOrg/Gallery 官方Release 1.14.3 arm64版，GPL开源",
+   "version": "1.14.3",
+   "versionCode": 0
+  },
+  {
+   "audience": "手机里存了本地音乐文件、想要干净播放器的人",
+   "category": "音乐",
+   "caution": "只播放本地文件，在线听歌、歌词联网匹配没有。无联网权限，完全离线。",
+   "collect": "不收集。无联网权限，播放记录只在本机。",
+   "desc": "本地音乐播放器：播放手机里的音乐文件，支持歌单、均衡器、定时关闭。无广告、无账号、不联网。",
+   "downloadUrl": "https://github.com/OxygenCobalt/Auxio/releases/download/v4.1.5/Auxio_v4.1.5.apk",
+   "downloads": 36993,
+   "featured": false,
+   "icon": "音",
+   "id": "auxio",
+   "name": "Auxio 本地音乐",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "读不到本地音乐文件，没法播放",
+     "name": "读取音频文件",
+     "why": "扫描并播放手机里的音乐"
+    },
+    {
+     "ifNot": "切到后台可能被系统暂停",
+     "name": "前台服务",
+     "why": "后台持续播放音乐"
+    },
+    {
+     "ifNot": "锁屏和通知栏看不到播放控制",
+     "name": "通知",
+     "why": "显示正在播放和控制按钮"
+    },
+    {
+     "ifNot": "息屏后播放可能中断",
+     "name": "唤醒锁",
+     "why": "播放时保持CPU工作"
+    }
+   ],
+   "pkg": "org.oxycblt.auxio",
+   "sha256": "",
+   "size": 11149659,
+   "source": "github.com/OxygenCobalt/Auxio，GPL-3.0，2026-12-23核实v4.1.5",
+   "version": "4.1.5",
+   "versionCode": 75
+  },
+  {
+   "audience": "想要干净浏览器、讨厌广告弹窗的人",
+   "category": "日常应用",
+   "caution": "安装包很大（约309MB），下载费流量，建议WiFi下。仅64位机型。",
+   "collect": "不收集。无谷歌账号同步，浏览记录只在本机。",
+   "desc": "Chromium 内核浏览器，自带广告拦截，关掉谷歌的追踪和遥测。",
+   "downloadUrl": "https://github.com/uazo/cromite/releases/download/v153.0.8010.37-11507ac1061b5ea227806f5e84db5a57df6ccf6a/arm64_ChromePublic.apk",
+   "downloads": 205954,
+   "featured": false,
+   "icon": "浏",
+   "id": "cromite",
+   "name": "Cromite 浏览器",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "打不开任何网页",
+     "name": "联网",
+     "why": "打开网页"
+    },
+    {
+     "ifNot": "收不到网页推送，不影响浏览",
+     "name": "通知",
+     "why": "网页通知提醒"
+    }
+   ],
+   "pkg": "org.cromite.cromite",
+   "sha256": "",
+   "size": 323809949,
+   "source": "github.com/uazo/cromite，GPL-3.0，2026-12-23核实",
+   "version": "153.0.8010.37",
+   "versionCode": 0
+  },
+  {
+   "audience": "嫌自带文件管理广告多的人",
+   "category": "日常应用",
+   "caution": "管理全部文件需要授权，授权前想清楚。",
+   "collect": "不收集。文件操作只在本机和你连的局域网设备。",
+   "desc": "干净的文件管理器，支持压缩包、FTP/SMB局域网文件，无广告。",
+   "downloadUrl": "https://github.com/zhanghai/MaterialFiles/releases/download/v1.7.5/app-release-universal.apk",
+   "downloads": 95945,
+   "featured": false,
+   "icon": "文",
+   "id": "material-files",
+   "name": "Material Files 文件管理",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "只能看自己目录，管不了下载等文件夹",
+     "name": "全部文件访问",
+     "why": "管理手机里的文件"
+    },
+    {
+     "ifNot": "局域网文件功能用不了，本地正常",
+     "name": "联网",
+     "why": "连FTP/SMB局域网文件"
+    }
+   ],
+   "pkg": "me.zhanghai.android.files",
+   "sha256": "",
+   "size": 13747821,
+   "source": "github.com/zhanghai/MaterialFiles，GPL-3.0，2026-12-23核实",
+   "version": "1.7.5",
+   "versionCode": 0
+  },
+  {
+   "audience": "手机里存视频、要万能播放的人",
+   "category": "影音阅读",
+   "caution": "界面极简，没有在线片源，只播本地和直链。仅64位机型。",
+   "collect": "不收集。播放记录只在本机。",
+   "desc": "本地视频播放器，格式支持极广，硬解流畅，无广告。",
+   "downloadUrl": "https://github.com/mpv-android/mpv-android/releases/download/2026-09-17/app-default-arm64-v8a-release.apk",
+   "downloads": 37448,
+   "featured": false,
+   "icon": "播",
+   "id": "mpv",
+   "name": "mpv 视频播放",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "找不到本地视频",
+     "name": "读取媒体文件",
+     "why": "播放手机里的视频"
+    },
+    {
+     "ifNot": "只能播本地文件",
+     "name": "联网",
+     "why": "播放网络直链视频"
+    }
+   ],
+   "pkg": "is.xyz.mpv",
+   "sha256": "",
+   "size": 34290346,
+   "source": "github.com/mpv-android/mpv-android，MIT，2026-12-23核实",
+   "version": "2026-09-17",
+   "versionCode": 0
+  },
+  {
+   "audience": "经常扫码、怕扫码软件偷数据的人",
+   "category": "日常应用",
+   "caution": "只能扫码生成，不能付款，付款请用支付软件。",
+   "collect": "不收集。扫码结果只在本机。",
+   "desc": "扫码和生成二维码，离线可用，不联网不收集。",
+   "downloadUrl": "https://github.com/markusfisch/BinaryEye/releases/download/1.77.4/app-release.apk",
+   "downloads": 3327,
+   "featured": false,
+   "icon": "码",
+   "id": "binary-eye",
+   "name": "Binary Eye 二维码",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "没法扫码，只能从图片识别",
+     "name": "相机",
+     "why": "扫描二维码"
+    }
+   ],
+   "pkg": "de.markusfisch.android.binaryeye",
+   "sha256": "",
+   "size": 7610560,
+   "source": "github.com/markusfisch/BinaryEye，MIT，2026-12-23核实",
+   "version": "1.77.4",
+   "versionCode": 0
+  },
+  {
+   "audience": "密码多记不住、又不放心云端的人",
+   "category": "系统工具",
+   "caution": "主密码忘了谁也找不回，务必记牢并备份密码库文件。",
+   "collect": "不收集。密码库只在本机，同步靠你自己拷文件。",
+   "desc": "离线密码保险箱，密码存在本地加密文件，不上云。",
+   "downloadUrl": "https://github.com/Kunzisoft/KeePassDX/releases/download/4.6.2/KeePassDX-4.6.2-libre.apk",
+   "downloads": 16778,
+   "featured": false,
+   "icon": "密",
+   "id": "keepassdx",
+   "name": "KeePassDX 密码管理",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "只能输主密码解锁",
+     "name": "生物识别",
+     "why": "指纹解锁密码库"
+    },
+    {
+     "ifNot": "打不开密码库",
+     "name": "存储",
+     "why": "读写密码库文件"
+    }
+   ],
+   "pkg": "com.kunzisoft.keepass.libre",
+   "sha256": "",
+   "size": 16359011,
+   "source": "github.com/Kunzisoft/KeePassDX，GPL-3.0，2026-12-23核实",
+   "version": "4.6.2",
+   "versionCode": 0
+  },
+  {
+   "audience": "写日记、记事、要文件自己掌控的人",
+   "category": "日常应用",
+   "caution": "没有云同步，换机自己拷文件。",
+   "collect": "不收集。笔记文件只在本机。",
+   "desc": "纯文本/Markdown笔记，文件就是普通文本，不锁定格式。",
+   "downloadUrl": "https://github.com/gsantner/markor/releases/download/v2026.10.0/net.gsantner.markor-v164-2026.10.0-flavorDefault-release.apk",
+   "downloads": 21761,
+   "featured": false,
+   "icon": "记",
+   "id": "markor",
+   "name": "Markor 笔记",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "笔记存不下来",
+     "name": "存储",
+     "why": "读写笔记文件"
+    }
+   ],
+   "pkg": "net.gsantner.markor",
+   "sha256": "",
+   "size": 11861047,
+   "source": "github.com/gsantner/markor，开源，2026-12-23核实",
+   "version": "2026.10.0",
+   "versionCode": 0
+  },
+  {
+   "audience": "爱折腾词库、要双拼五笔的人",
+   "category": "日常应用",
+   "caution": "上手门槛高，要自己配方案；普通用户上手较难。仅64位。",
+   "collect": "不收集。输入内容只在本机。",
+   "desc": "Rime 引擎输入法，可深度定制词库和键盘，离线不联网。",
+   "downloadUrl": "https://github.com/osfans/trime/releases/download/v3.3.13/com.osfans.trime-v3.3.13-0-gb5cad1a4-arm64-v8a-release.apk",
+   "downloads": 9189,
+   "featured": false,
+   "icon": "同",
+   "id": "trime",
+   "name": "同文输入法 Trime",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "—",
+     "name": "无联网权限",
+     "why": "离线输入"
+    }
+   ],
+   "pkg": "com.osfans.trime",
+   "sha256": "",
+   "size": 9252039,
+   "source": "github.com/osfans/trime，GPL-3.0，2026-12-23核实",
+   "version": "3.3.13",
+   "versionCode": 0
+  },
+  {
+   "audience": "玩机、写脚本、连服务器的人",
+   "category": "系统工具",
+   "caution": "软件源在境外，装包可能慢；不懂命令行的用不上。仅64位。",
+   "collect": "不收集。命令和文件只在本机。",
+   "desc": "手机上的Linux终端，能装Python、SSH等命令行工具。",
+   "downloadUrl": "https://github.com/termux/termux-app/releases/download/v0.118.3/termux-app_v0.118.3%2Bgithub-debug_arm64-v8a.apk",
+   "downloads": 1678593,
+   "featured": false,
+   "icon": "终",
+   "id": "termux",
+   "name": "Termux 终端",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "只能用Termux自己目录",
+     "name": "存储",
+     "why": "访问手机文件"
+    },
+    {
+     "ifNot": "装不了包",
+     "name": "联网",
+     "why": "装软件包、连服务器"
+    }
+   ],
+   "pkg": "com.termux",
+   "sha256": "",
+   "size": 35106607,
+   "source": "github.com/termux/termux-app，开源，2026-12-23核实",
+   "version": "0.118.3",
+   "versionCode": 0
+  },
+  {
+   "audience": "想看清应用底细、冻结流氓应用的人",
+   "category": "系统工具",
+   "caution": "功能强也危险，冻结系统组件前看清说明。",
+   "collect": "不收集。扫描结果只在本机。",
+   "desc": "查看每个应用的权限、组件、追踪器，可冻结停用应用。",
+   "downloadUrl": "https://github.com/MuntashirAkon/AppManager/releases/download/v4.1.1/AppManager_v4.1.1.apk",
+   "downloads": 132096,
+   "featured": false,
+   "icon": "管",
+   "id": "app-manager",
+   "name": "App Manager 应用管理",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "看不到应用列表",
+     "name": "查询全部应用",
+     "why": "列出已装应用"
+    },
+    {
+     "ifNot": "只能看，不能冻结",
+     "name": "Shizuku/Root（可选）",
+     "why": "冻结停用应用"
+    }
+   ],
+   "pkg": "io.github.muntashirakon.AppManager",
+   "sha256": "",
+   "size": 28270163,
+   "source": "github.com/MuntashirAkon/AppManager，开源，2026-12-23核实",
+   "version": "4.1.1",
+   "versionCode": 0
+  },
+  {
+   "audience": "嫌自带天气广告多的人",
+   "category": "日常应用",
+   "caution": "天气数据来自第三方源，个别源国内可能慢，可在设置换源。仅64位。",
+   "collect": "位置只用于查天气，可手动选城市不给定位。",
+   "desc": "开源天气应用，无广告，数据源可选。",
+   "downloadUrl": "https://github.com/breezy-weather/breezy-weather/releases/download/v6.2.3/breezy-weather-arm64-v8a-v6.2.3_standard.apk",
+   "downloads": 61916,
+   "featured": false,
+   "icon": "天",
+   "id": "breezy-weather",
+   "name": "Breezy Weather 天气",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "手动选城市即可",
+     "name": "定位（可选）",
+     "why": "自动查本地天气"
+    },
+    {
+     "ifNot": "查不了天气",
+     "name": "联网",
+     "why": "获取天气数据"
+    }
+   ],
+   "pkg": "org.breezyweather",
+   "sha256": "",
+   "size": 15850727,
+   "source": "github.com/breezy-weather/breezy-weather，LGPL-3.0，2026-12-23核实",
+   "version": "6.2.3",
+   "versionCode": 0
+  },
+  {
+   "audience": "出门没网、怕地图软件追踪的人",
+   "category": "日常应用",
+   "caution": "国内地图数据不如高德百度细，找店找路可能不准；适合离线看地图。",
+   "collect": "不收集。定位只在本机算路线。",
+   "desc": "离线地图，下载地图包后无网也能导航，无广告不追踪。",
+   "downloadUrl": "https://github.com/organicmaps/organicmaps/releases/download/2026.12.23-1-android/OrganicMaps-26122301-web-release.apk",
+   "downloads": 6186,
+   "featured": false,
+   "icon": "图",
+   "id": "organic-maps",
+   "name": "Organic Maps 离线地图",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "只能手动看地图",
+     "name": "定位",
+     "why": "导航定位"
+    },
+    {
+     "ifNot": "下不了地图",
+     "name": "联网",
+     "why": "下载离线地图包"
+    }
+   ],
+   "pkg": "app.organicmaps",
+   "sha256": "",
+   "size": 66138937,
+   "source": "github.com/organicmaps/organicmaps，开源，2026-12-23核实",
+   "version": "2026.12.23-1",
+   "versionCode": 0
+  },
+  {
+   "audience": "想自己掌控信息来源的人",
+   "category": "影音阅读",
+   "caution": "要自己找RSS源，国内站点很多不支持RSS。",
+   "collect": "不收集。订阅列表只在本机。",
+   "desc": "RSS订阅阅读，自己加订阅源看文章，无算法推荐。",
+   "downloadUrl": "https://github.com/spacecowboy/Feeder/releases/download/2.26.0/app-fdroid-release.apk",
+   "downloads": 7373,
+   "featured": false,
+   "icon": "阅",
+   "id": "feeder",
+   "name": "Feeder RSS阅读",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "看不了新文章",
+     "name": "联网",
+     "why": "拉取订阅文章"
+    }
+   ],
+   "pkg": "com.nononsenseapps.feeder.fdroid",
+   "sha256": "",
+   "size": 64665838,
+   "source": "github.com/spacecowboy/Feeder，GPL-3.0，2026-12-23核实",
+   "version": "2.26.0",
+   "versionCode": 0
+  },
+  {
+   "audience": "要英文键盘、怕输入法偷数据的人",
+   "category": "日常应用",
+   "caution": "中文拼音不如国产输入法，中文用户建议同文或小企鹅。",
+   "collect": "不收集。无联网权限，输入只在本机。",
+   "desc": "开源键盘，无联网权限，支持滑行输入和多语言。",
+   "downloadUrl": "https://github.com/Helium314/HeliBoard/releases/download/v4.2/HeliBoard_4.2-release.apk",
+   "downloads": 56604,
+   "featured": false,
+   "icon": "键",
+   "id": "heliboard",
+   "name": "HeliBoard 键盘",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "—",
+     "name": "无联网权限",
+     "why": "离线输入"
+    }
+   ],
+   "pkg": "helium314.keyboard",
+   "sha256": "",
+   "size": 22431797,
+   "source": "github.com/Helium314/HeliBoard，GPL-3.0，2026-12-23核实",
+   "version": "4.2",
+   "versionCode": 0
+  },
+  {
+   "audience": "开了两步验证、怕丢账号的人",
+   "category": "系统工具",
+   "caution": "换机前务必导出备份，丢了验证码找不回。",
+   "collect": "不收集。密钥只在本机加密保存。",
+   "desc": "两步验证码管理，离线生成，加密备份。",
+   "downloadUrl": "https://github.com/beemdevelopment/Aegis/releases/download/v3.4.3/aegis-v3.4.3.apk",
+   "downloads": 72596,
+   "featured": false,
+   "icon": "验",
+   "id": "aegis",
+   "name": "Aegis 两步验证",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "只能手动输密钥",
+     "name": "相机",
+     "why": "扫码添加账号"
+    },
+    {
+     "ifNot": "只能输密码",
+     "name": "生物识别",
+     "why": "指纹解锁"
+    }
+   ],
+   "pkg": "com.beemdevelopment.aegis",
+   "sha256": "",
+   "size": 6881897,
+   "source": "github.com/beemdevelopment/Aegis，GPL-3.0，2026-12-23核实",
+   "version": "3.4.3",
+   "versionCode": 0
+  },
+  {
+   "audience": "下种子文件的人",
+   "category": "系统工具",
+   "caution": "只下合法内容；速度看种子热度。仅64位。",
+   "collect": "不收集。下载记录只在本机。",
+   "desc": "BT种子下载工具，无广告，支持磁力链接。",
+   "downloadUrl": "https://github.com/proninyaroslav/libretorrent/releases/download/4.1.1/LibreTorrent-4.1.1-arm64-v8a.apk",
+   "downloads": 74980,
+   "featured": false,
+   "icon": "下",
+   "id": "libretorrent",
+   "name": "LibreTorrent 下载",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "下不了",
+     "name": "联网",
+     "why": "下载种子内容"
+    },
+    {
+     "ifNot": "文件存不下来",
+     "name": "存储",
+     "why": "保存下载文件"
+    },
+    {
+     "ifNot": "看不到进度通知",
+     "name": "通知",
+     "why": "下载进度提醒"
+    }
+   ],
+   "pkg": "org.proninyaroslav.libretorrent",
+   "sha256": "",
+   "size": 23110072,
+   "source": "github.com/proninyaroslav/libretorrent，GPL-3.0，2026-12-23核实",
+   "version": "4.1.1",
+   "versionCode": 0
+  },
+  {
+   "audience": "照片文件想自动备份到电脑的人",
+   "category": "系统工具",
+   "caution": "两台设备要装同一软件并配对，上手稍难。仅64位。",
+   "collect": "不收集。文件在你的设备之间直传。",
+   "desc": "手机电脑文件自动同步，点对点直连不经云服务器。",
+   "downloadUrl": "https://github.com/Catfriend1/syncthing-android/releases/download/v2.2.0.2/com.github.catfriend1.syncthingfork_release_v2.2.0.2_arm64-v8a.apk",
+   "downloads": 81488,
+   "featured": false,
+   "icon": "同",
+   "id": "syncthing",
+   "name": "Syncthing 同步",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "同步不了",
+     "name": "联网",
+     "why": "设备间同步文件"
+    },
+    {
+     "ifNot": "只能同步自己目录",
+     "name": "全部文件访问",
+     "why": "同步任意文件夹"
+    },
+    {
+     "ifNot": "可能被系统杀掉不同步",
+     "name": "忽略电池优化",
+     "why": "后台持续同步"
+    }
+   ],
+   "pkg": "com.github.catfriend1.syncthingfork",
+   "sha256": "",
+   "size": 19319025,
+   "source": "github.com/Catfriend1/syncthing-android，MPL-2.0，2026-12-23核实",
+   "version": "2.2.0.2",
+   "versionCode": 0
+  },
+  {
+   "audience": "记日程、嫌自带日历广告的人",
+   "category": "日常应用",
+   "caution": "没有云同步，农历节假日支持有限。",
+   "collect": "不收集。日程只在本机。",
+   "desc": "离线日历日程，无广告无账号。",
+   "downloadUrl": "https://github.com/FossifyOrg/Calendar/releases/download/1.12.2/calendar-25-foss-release.apk",
+   "downloads": 25047,
+   "featured": false,
+   "icon": "历",
+   "id": "fossify-calendar",
+   "name": "Fossify 日历",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "到点不提醒",
+     "name": "通知",
+     "why": "日程提醒"
+    },
+    {
+     "ifNot": "只能用它自己的日程",
+     "name": "日历读写",
+     "why": "读写系统日历"
+    }
+   ],
+   "pkg": "org.fossify.calendar",
+   "sha256": "",
+   "size": 8228441,
+   "source": "github.com/FossifyOrg/Calendar，GPL-3.0，2026-12-23核实",
+   "version": "1.12.2",
+   "versionCode": 0
+  },
+  {
+   "audience": "要干净闹钟的人",
+   "category": "日常应用",
+   "caution": "闹钟要给通知和忽略电池优化权限，不然可能不响。",
+   "collect": "不收集。",
+   "desc": "闹钟、计时器、秒表、世界时钟，无广告。",
+   "downloadUrl": "https://github.com/FossifyOrg/Clock/releases/download/1.6.0/clock-10-foss-release.apk",
+   "downloads": 18889,
+   "featured": false,
+   "icon": "钟",
+   "id": "fossify-clock",
+   "name": "Fossify 时钟",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "闹钟可能不响",
+     "name": "通知",
+     "why": "闹钟提醒"
+    },
+    {
+     "ifNot": "可能被系统延迟",
+     "name": "忽略电池优化",
+     "why": "保证准时响铃"
+    }
+   ],
+   "pkg": "org.fossify.clock",
+   "sha256": "",
+   "size": 9110265,
+   "source": "github.com/FossifyOrg/Clock，GPL-3.0，2026-12-23核实",
+   "version": "1.6.0",
+   "versionCode": 0
+  },
+  {
+   "audience": "想在一个应用里听各家国内平台歌曲、手机电视都用的人",
+   "category": "音乐",
+   "caution": "聚合第三方音源：部分歌曲需对应平台会员、只能试听或音源可能失效，聚合策略会自动换源。权限较多（见权限说明），介意的可只用Auxio本地音乐。",
+   "collect": "搜索和播放请求发给各音乐平台；账号登录信息由对应平台处理。商店未实测其数据收集，开源可查。",
+   "desc": "聚合网易云、QQ音乐、酷狗、汽水等国内音源的音乐客户端，手机、平板、电视通用，支持榜单、歌单、聚合搜索、后台播放。",
+   "downloadUrl": "https://github.com/mytv-android/myMusic/releases/download/v1.2.186/myMusic-1.2.186-all.apk",
+   "downloads": 3223,
+   "featured": false,
+   "icon": "乐",
+   "id": "mymusic",
+   "name": "myMusic 聚合音乐",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "在线歌曲听不了",
+     "name": "联网",
+     "why": "搜索和播放各平台歌曲"
+    },
+    {
+     "ifNot": "切后台可能停播",
+     "name": "前台服务/唤醒锁",
+     "why": "后台和息屏持续播放"
+    },
+    {
+     "ifNot": "通知栏看不到控制",
+     "name": "通知",
+     "why": "播放控制通知"
+    },
+    {
+     "ifNot": "本地文件播不了、下载存不下",
+     "name": "读取音频/存储",
+     "why": "播放和下载本地音乐文件"
+    },
+    {
+     "ifNot": "悬浮窗功能用不了，不影响听歌",
+     "name": "悬浮窗",
+     "why": "悬浮歌词/播放窗"
+    },
+    {
+     "ifNot": "识曲用不了，不影响听歌",
+     "name": "录音",
+     "why": "听歌识曲类功能"
+    },
+    {
+     "ifNot": "更新要手动下载安装",
+     "name": "安装应用",
+     "why": "应用内更新自己"
+    }
+   ],
+   "pkg": "com.github.mytv.music",
+   "sha256": "25006148ecd9c17a0b5a6f2e6dfd2c97ea0276f2c7043b86aa9166bb4bc5c455",
+   "size": 37475518,
+   "source": "github.com/mytv-android/myMusic，AGPL-3.0，2026-12-23核实v1.2.186官方Release",
+   "version": "1.2.186",
+   "versionCode": 0
+  },
+  {
+   "audience": "嫌官方客户端臃肿、想要清爽看 B站的人。",
+   "category": "影音阅读",
+   "caution": "第三方客户端，接口随 B站调整可能失效或需更新；登录有极小概率触发风控，重要账号请自行斟酌；会员/付费内容仍受 B站规则限制。",
+   "collect": "登录后会把账号凭据发给哔哩哔哩服务器换取内容；播放记录、收藏等按 B站账号规则同步。应用本身开源，无广告 SDK。",
+   "desc": "B站第三方客户端（非哔哩哔哩官方出品）：看视频、追番、直播、听音频，界面清爽、无开屏广告，可自定义首页与播放设置。",
+   "downloadUrl": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_android_2.2.1-217fb54f5%2B5655_arm64-v8a.apk",
+   "downloads": 114835,
+   "featured": true,
+   "icon": "哔",
+   "id": "piliplus",
+   "name": "PiliPlus",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "不给则无法播放任何在线内容",
+     "name": "网络",
+     "why": "加载视频、弹幕、评论与直播"
+    },
+    {
+     "ifNot": "不给则不能下载缓存和保存图片",
+     "name": "存储/相册",
+     "why": "缓存下载视频、保存封面与截图"
+    },
+    {
+     "ifNot": "不给则收不到提醒，不影响看视频",
+     "name": "通知",
+     "why": "私信、更新与下载完成提醒"
+    },
+    {
+     "ifNot": "不给则切出去播放会暂停",
+     "name": "画中画/悬浮窗",
+     "why": "小窗播放、后台听视频"
+    }
+   ],
+   "pkg": "com.example.piliplus",
+   "sha256": "",
+   "size": 25335911,
+   "source": "GitHub 仓库 bggRGjQaUbCoE/PiliPlus，许可证 GPL-3.0，2026-12-23 核实",
+   "version": "2.2.1",
+   "versionCode": 0
+  },
+  {
+   "audience": "想要无广告、不上传输入内容的中文输入法，或需要 Rime 等方案的人。",
+   "category": "系统工具",
+   "caution": "需在系统设置里手动启用并切换为默认输入法；首次上手配置较多；本条目为主程序，Rime 等方案需另装对应插件包。",
+   "collect": "输入内容在本机处理；主程序不依赖联网，剪贴板记录只存本机。插件由你自行选择安装。",
+   "desc": "开源输入法框架 Fcitx5 的安卓版：拼音、双拼、五笔等中文输入，可装 Rime 等插件扩展方案，词库与配置都在本机。",
+   "downloadUrl": "https://github.com/fcitx5-android/fcitx5-android/releases/download/0.1.3/org.fcitx.fcitx5.android-0.1.3-0-g048f581c-arm64-v8a-release.apk",
+   "downloads": 43121,
+   "featured": false,
+   "icon": "企",
+   "id": "fcitx5-android",
+   "name": "小企鹅输入法",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "不启用则无法用它打字",
+     "name": "输入法服务（系统设置启用）",
+     "why": "作为键盘在所有应用里输入文字"
+    },
+    {
+     "ifNot": "不给则没有剪贴板记录功能",
+     "name": "剪贴板",
+     "why": "剪贴板历史与快捷粘贴"
+    },
+    {
+     "ifNot": "不给则不能导入导出词库和配置",
+     "name": "存储",
+     "why": "导入词库、备份与恢复配置"
+    },
+    {
+     "ifNot": "不给则按键无振动，不影响输入",
+     "name": "振动",
+     "why": "按键振动反馈"
+    }
+   ],
+   "pkg": "org.fcitx.fcitx5.android",
+   "sha256": "",
+   "size": 45935104,
+   "source": "GitHub 仓库 fcitx5-android/fcitx5-android，许可证 LGPL-2.1，2026-12-23 核实",
+   "version": "0.1.3",
+   "versionCode": 0
+  },
+  {
+   "audience": "想把笔记数据握在自己手里、做知识库和双链整理的人。",
+   "category": "日常应用",
+   "caution": "安装包约124MB（129,907,282 字节），占用空间大；功能多、上手有学习成本；同步前先备份工作空间。",
+   "collect": "笔记默认存本机；只有你开启官方云同步或自托管同步时才上传，且支持端到端加密。付费功能为同步等增值服务。",
+   "desc": "本地优先的双向链接笔记：块编辑、Markdown、关系图谱，可自托管同步，数据以开放格式存本机。注意安装包约124MB，体积较大。",
+   "downloadUrl": "https://github.com/siyuan-note/siyuan/releases/download/v3.9.0/siyuan-3.9.0.apk",
+   "downloads": 3485,
+   "featured": false,
+   "icon": "源",
+   "id": "siyuan",
+   "name": "思源笔记",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "不给则无法创建和打开笔记",
+     "name": "存储/所有文件",
+     "why": "读写本机笔记工作空间与附件"
+    },
+    {
+     "ifNot": "不给则只能纯本地使用，不能同步",
+     "name": "网络",
+     "why": "云同步、检查更新、剪藏网页"
+    },
+    {
+     "ifNot": "不给则收不到同步提醒，不影响记笔记",
+     "name": "通知",
+     "why": "同步状态与提醒"
+    }
+   ],
+   "pkg": "org.b3log.siyuan",
+   "sha256": "",
+   "size": 129907282,
+   "source": "GitHub 仓库 siyuan-note/siyuan，许可证 AGPL-3.0，2026-12-23 核实",
+   "version": "3.9.0",
+   "versionCode": 0
+  },
+  {
+   "audience": "看 PDF/EPUB 电子书、想要强排版控制或用墨水屏设备的人。",
+   "category": "影音阅读",
+   "caution": "界面偏极客、菜单层级深，新手需要适应；打开大 PDF 较吃性能。",
+   "collect": "书籍与阅读进度存本机；仅在使用 OPDS 书库、云同步等功能时联网。",
+   "desc": "开源电子书阅读器：支持 PDF、EPUB、DjVu、FB2、MOBI 等格式，排版与字体高度可调，对墨水屏友好。",
+   "downloadUrl": "https://github.com/koreader/koreader/releases/download/v2026.07.1/koreader-android-arm64-v2026.07.1.apk",
+   "downloads": 103420,
+   "featured": false,
+   "icon": "读",
+   "id": "koreader",
+   "name": "KOReader",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "不给则找不到也打不开书",
+     "name": "存储/所有文件",
+     "why": "打开本机电子书、保存阅读进度"
+    },
+    {
+     "ifNot": "不给则只能看本机已有的书",
+     "name": "网络",
+     "why": "OPDS 在线书库、云同步进度、查词"
+    },
+    {
+     "ifNot": "不给则按系统超时熄屏",
+     "name": "屏幕常亮",
+     "why": "阅读时保持屏幕不熄"
+    }
+   ],
+   "pkg": "org.koreader.launcher",
+   "sha256": "",
+   "size": 30084751,
+   "source": "GitHub 仓库 koreader/koreader，许可证 AGPL-3.0，2026-12-23 核实",
+   "version": "2026.07.1",
+   "versionCode": 0
+  },
+  {
+   "audience": "想要现代界面阅读器、并用 AI 帮读长文的人。",
+   "category": "影音阅读",
+   "caution": "AI 功能需自行配置接口与密钥，可能产生接口费用；同步需自备 WebDAV 等服务。",
+   "collect": "书籍存本机；使用 AI 功能时，所选文本会发给你配置的 AI 接口；同步走你自己的 WebDAV 等服务。",
+   "desc": "开源电子书阅读器：支持 EPUB 等多种格式，带 AI 辅助阅读（摘要、问答需自备接口），可同步阅读数据。",
+   "downloadUrl": "https://github.com/Anxcye/anx-reader/releases/download/v1.14.0/Anx-Reader-android-1.14.0-arm64-v8a.apk",
+   "downloads": 26066,
+   "featured": false,
+   "icon": "安",
+   "id": "anx-reader",
+   "name": "Anx Reader",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "不给则无法导入和打开书籍",
+     "name": "存储",
+     "why": "导入电子书、保存笔记与进度"
+    },
+    {
+     "ifNot": "不给则 AI 与同步不可用，只能离线看书",
+     "name": "网络",
+     "why": "AI 问答/摘要、WebDAV 同步、下载书籍"
+    },
+    {
+     "ifNot": "不给则收不到提醒，不影响阅读",
+     "name": "通知",
+     "why": "同步与下载完成提醒"
+    }
+   ],
+   "pkg": "com.anxcye.anx_reader",
+   "sha256": "",
+   "size": 27520363,
+   "source": "GitHub 仓库 Anxcye/anx-reader，许可证 MIT，2026-12-23 核实",
+   "version": "1.14.0",
+   "versionCode": 0
+  },
+  {
+   "audience": "想清理国产手机预装/遥测应用、又不想 Root 的人。",
+   "category": "系统工具",
+   "caution": "必须先装 Shizuku 并配对激活（重启后需重新激活）；卸错系统组件可能导致功能异常，优先禁用、保留可恢复，重要组件先查说明。",
+   "collect": "只在本机读取已安装应用列表，不上传；卸载操作经 Shizuku 在本机执行。",
+   "desc": "免 Root 卸载预装应用：配合 Shizuku 卸载或禁用系统预装软件，带应用说明与可恢复列表。",
+   "downloadUrl": "https://github.com/samolego/Canta/releases/download/v4.1.0/androidApp-release.apk",
+   "downloads": 186745,
+   "featured": false,
+   "icon": "卸",
+   "id": "canta",
+   "name": "Canta",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "不给则无法卸载任何预装应用",
+     "name": "Shizuku 授权",
+     "why": "借 Shizuku 的权限卸载/禁用预装应用"
+    },
+    {
+     "ifNot": "不给则列表为空，无法选择卸载对象",
+     "name": "查询已安装应用",
+     "why": "列出可卸载的预装与第三方应用"
+    }
+   ],
+   "pkg": "io.github.samolego.canta",
+   "sha256": "",
+   "size": 5187699,
+   "source": "GitHub 仓库 samolego/Canta，许可证 LGPL-3.0，2026-12-23 核实",
+   "version": "4.1.0",
+   "versionCode": 0
+  },
+  {
+   "audience": "想冻结毒瘤/低频应用、减少后台唤醒的人。",
+   "category": "系统工具",
+   "caution": "需 Shizuku、Root、设备管理员或无障碍等模式之一才能工作；冻结系统关键组件可能影响通知与功能，冻结后该应用收不到消息。",
+   "collect": "只在本机管理应用状态，不上传应用列表。",
+   "desc": "免 Root 冻结应用：禁用、隐藏、暂停或卸载不常用应用，阻止其后台运行与自启，省电省内存。",
+   "downloadUrl": "https://github.com/aistra0528/Hail/releases/download/v1.11.0/Hail-v1.11.0.apk",
+   "downloads": 125531,
+   "featured": false,
+   "icon": "雹",
+   "id": "hail",
+   "name": "Hail 雹",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "不给则无法冻结任何应用",
+     "name": "Shizuku/Root/设备管理员（任一模式）",
+     "why": "执行禁用、隐藏、暂停应用"
+    },
+    {
+     "ifNot": "不给则无法选择要冻结的应用",
+     "name": "查询已安装应用",
+     "why": "列出可冻结的应用"
+    },
+    {
+     "ifNot": "不用该模式可不给，改用 Shizuku 模式",
+     "name": "无障碍服务（可选模式）",
+     "why": "在无 Shizuku 时辅助执行冻结"
+    }
+   ],
+   "pkg": "com.aistra.hail",
+   "sha256": "",
+   "size": 5760575,
+   "source": "GitHub 仓库 aistra0528/Hail，许可证 GPL-3.0，2026-12-23 核实",
+   "version": "1.11.0",
+   "versionCode": 0
+  },
+  {
+   "audience": "想看清应用里塞了什么 SDK、做隐私与臃肿排查的人。",
+   "category": "系统工具",
+   "caution": "能看清成分不等于能删除成分；部分库识别靠规则库，未收录的库会显示未知。",
+   "collect": "只在本机扫描已安装应用信息，不上传；本条目为 foss 版。",
+   "desc": "查看应用的成分：列出每个应用用的第三方库、SDK、权限与组件，判断应用是否臃肿、是否夹带追踪 SDK。",
+   "downloadUrl": "https://github.com/LibChecker/LibChecker/releases/download/2.5.5.1/LibChecker-2.5.5.1.2a0850a-2955-foss-release.apk",
+   "downloads": 10834,
+   "featured": false,
+   "icon": "库",
+   "id": "libchecker",
+   "name": "LibChecker",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "不给则看不到任何应用的成分",
+     "name": "查询已安装应用",
+     "why": "扫描应用的库、权限与组件信息"
+    },
+    {
+     "ifNot": "不给则不能导出报告，不影响查看",
+     "name": "存储",
+     "why": "导出应用成分报告与快照对比"
+    }
+   ],
+   "pkg": "com.absinthe.libchecker",
+   "sha256": "",
+   "size": 4302969,
+   "source": "GitHub 仓库 LibChecker/LibChecker，许可证 Apache-2.0，2026-12-23 核实",
+   "version": "2.5.5.1",
+   "versionCode": 0
+  },
+  {
+   "audience": "被骚扰电话/垃圾短信困扰、又信不过云端拦截应用的人。",
+   "category": "系统工具",
+   "caution": "需设为默认来电筛选/短信应用才能拦截；规则需自己维护，设错可能误拦快递、外卖等重要来电，先用通知模式观察。",
+   "collect": "规则与拦截记录只存本机；without-internet 版没有网络权限，无法上传任何数据。",
+   "desc": "开源来电与短信拦截：按号码规则、正则、号段拦截骚扰电话和垃圾短信。本条目为 without-internet 版，无联网权限。",
+   "downloadUrl": "https://github.com/aj3423/SpamBlocker/releases/download/v5.21/app-release.without-internet-permission.apk",
+   "downloads": 1236,
+   "featured": false,
+   "icon": "拦",
+   "id": "spamblocker",
+   "name": "SpamBlocker",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "不给则无法拦截电话",
+     "name": "来电筛选（默认应用）",
+     "why": "识别并拦截骚扰来电"
+    },
+    {
+     "ifNot": "不给则无法拦截短信",
+     "name": "短信",
+     "why": "读取与拦截垃圾短信"
+    },
+    {
+     "ifNot": "不给则可能误拦熟人号码",
+     "name": "联系人",
+     "why": "放行通讯录联系人、避免误拦"
+    },
+    {
+     "ifNot": "不给则拦了也不提醒，需进应用查看",
+     "name": "通知",
+     "why": "拦截提醒与拦截记录通知"
+    }
+   ],
+   "pkg": "spam.blocker",
+   "sha256": "",
+   "size": 8478077,
+   "source": "GitHub 仓库 aj3423/SpamBlocker，许可证 MIT，2026-12-23 核实",
+   "version": "5.21",
+   "versionCode": 0
+  },
+  {
+   "audience": "经常处理图片、又不想装一堆带广告修图应用的人。",
+   "category": "日常应用",
+   "caution": "foss-arm64 版约103MB（107,826,476 字节），体积较大；功能多、菜单深；仅适用于 arm64 设备。",
+   "collect": "图片在本机处理；foss 版不含谷歌服务组件，OCR 等在本机完成。",
+   "desc": "开源图片工具箱：裁剪、压缩、格式转换、滤镜、拼图、OCR、去背景等几十种图片处理，一站式完成。本条目为 foss-arm64 版，体积约103MB。",
+   "downloadUrl": "https://github.com/T8RIN/ImageToolbox/releases/download/4.2.0/image-toolbox-4.2.0-foss-arm64-v8a.apk",
+   "downloads": 23810,
+   "featured": false,
+   "icon": "图",
+   "id": "imagetoolbox",
+   "name": "ImageToolbox",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "不给则选不了图也存不了结果",
+     "name": "相册/存储",
+     "why": "读取要处理的图片、保存处理结果"
+    },
+    {
+     "ifNot": "不给则不能在应用内拍照，可从相册选图",
+     "name": "相机",
+     "why": "直接拍照后处理"
+    },
+    {
+     "ifNot": "不给则收不到完成提醒，不影响处理",
+     "name": "通知",
+     "why": "批量处理完成提醒"
+    }
+   ],
+   "pkg": "ru.tech.imageresizershrinker",
+   "sha256": "",
+   "size": 107826476,
+   "source": "GitHub 仓库 T8RIN/ImageToolbox，许可证 Apache-2.0，2026-12-23 核实",
+   "version": "4.2.0",
+   "versionCode": 0
+  },
+  {
+   "audience": "想替代国产文件管理器、厌烦广告推荐的人",
+   "category": "工具",
+   "caution": "删除和移动文件前看清路径；管理全部文件需授予存储访问权限，误删难以恢复。",
+   "collect": "本地运行，不上传文件和个人数据",
+   "desc": "开源本地文件管理器，浏览、复制、移动、重命名、压缩和解压文件，无广告。",
+   "downloadUrl": "https://github.com/FossifyOrg/File-Manager/releases/download/1.6.5/file-manager-17-foss-release.apk",
+   "downloads": 21966,
+   "featured": false,
+   "icon": "文",
+   "id": "fossify-file-manager",
+   "name": "Fossify文件管理器",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "只能看到应用自己的目录，基本没法用",
+     "name": "存储/全部文件访问",
+     "why": "浏览和管理手机里的文件"
+    },
+    {
+     "ifNot": "操作照常进行，只是不弹进度通知",
+     "name": "通知",
+     "why": "显示复制、移动等操作的进度"
+    }
+   ],
+   "pkg": "org.fossify.filemanager",
+   "sha256": "",
+   "size": 10033818,
+   "source": "https://github.com/FossifyOrg/File-Manager",
+   "version": "1.6.5",
+   "versionCode": 0
+  },
+  {
+   "audience": "想换掉带广告和卡片推荐的系统短信的人",
+   "category": "通讯",
+   "caution": "必须设为默认短信应用才能正常发送和管理短信；国产系统上注意给自启动和后台权限，以免漏收验证码。",
+   "collect": "短信只存在本机，不上传",
+   "desc": "开源短信应用，收发短信和彩信，支持拦截黑名单、定时发送和备份导出，无广告。",
+   "downloadUrl": "https://github.com/FossifyOrg/Messages/releases/download/1.10.3/messages-27-foss-release.apk",
+   "downloads": 17127,
+   "featured": false,
+   "icon": "信",
+   "id": "fossify-messages",
+   "name": "Fossify短信",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "无法收发和显示短信",
+     "name": "短信",
+     "why": "读取、接收和发送短信"
+    },
+    {
+     "ifNot": "只显示号码，不影响收发",
+     "name": "联系人",
+     "why": "把号码显示为联系人姓名"
+    },
+    {
+     "ifNot": "收得到但不会弹提醒，容易漏看验证码",
+     "name": "通知",
+     "why": "新短信提醒"
+    }
+   ],
+   "pkg": "org.fossify.messages",
+   "sha256": "",
+   "size": 6791323,
+   "source": "https://github.com/FossifyOrg/Messages",
+   "version": "1.10.3",
+   "versionCode": 0
+  },
+  {
+   "audience": "想替代系统通讯录、自己掌控联系人数据的人",
+   "category": "通讯",
+   "caution": "联系人存在本机，换机前记得导出 vCard 备份；与云同步账号的联系人合并情况先小范围试。",
+   "collect": "联系人只存在本机，不上传",
+   "desc": "开源联系人管理，增删改查、分组、收藏、导入导出 vCard，无广告。",
+   "downloadUrl": "https://github.com/FossifyOrg/Contacts/releases/download/1.6.0/contacts-13-foss-release.apk",
+   "downloads": 29897,
+   "featured": false,
+   "icon": "人",
+   "id": "fossify-contacts",
+   "name": "Fossify联系人",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "看不到也改不了联系人",
+     "name": "联系人",
+     "why": "读取和修改通讯录"
+    },
+    {
+     "ifNot": "无法备份和恢复联系人",
+     "name": "存储",
+     "why": "导入导出 vCard 备份文件"
+    }
+   ],
+   "pkg": "org.fossify.contacts",
+   "sha256": "",
+   "size": 8602985,
+   "source": "https://github.com/FossifyOrg/Contacts",
+   "version": "1.6.0",
+   "versionCode": 0
+  },
+  {
+   "audience": "想换掉带广告和营销推荐的系统拨号盘的人",
+   "category": "通讯",
+   "caution": "需设为默认电话应用才能接打电话；没有云端骚扰号码库，陌生来电识别不如国产系统电话。",
+   "collect": "通话记录只存在本机，不上传",
+   "desc": "开源拨号和通话应用，通话记录、收藏联系人、黑名单拦截，无广告。",
+   "downloadUrl": "https://github.com/FossifyOrg/Phone/releases/download/1.11.1/phone-22-foss-release.apk",
+   "downloads": 52364,
+   "featured": false,
+   "icon": "话",
+   "id": "fossify-phone",
+   "name": "Fossify电话",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "无法打电话",
+     "name": "电话",
+     "why": "拨打和接听电话"
+    },
+    {
+     "ifNot": "看不到通话历史",
+     "name": "通话记录",
+     "why": "显示最近通话"
+    },
+    {
+     "ifNot": "只显示号码",
+     "name": "联系人",
+     "why": "拨号时匹配姓名和头像"
+    },
+    {
+     "ifNot": "可能错过未接提醒",
+     "name": "通知",
+     "why": "来电和未接来电提醒"
+    }
+   ],
+   "pkg": "org.fossify.phone",
+   "sha256": "",
+   "size": 9165050,
+   "source": "https://github.com/FossifyOrg/Phone",
+   "version": "1.11.1",
+   "versionCode": 0
+  },
+  {
+   "audience": "只需要一个干净计算器的人",
+   "category": "工具",
+   "caution": "功能就是计算器本身，没有云同步和复杂金融计算。",
+   "collect": "本地计算，不收集任何数据",
+   "desc": "开源计算器，基础运算加科学计算、历史记录和单位换算，无广告无联网。",
+   "downloadUrl": "https://github.com/FossifyOrg/Calculator/releases/download/1.4.0/calculator-10-foss-release.apk",
+   "downloads": 30834,
+   "featured": false,
+   "icon": "算",
+   "id": "fossify-calculator",
+   "name": "Fossify计算器",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "不影响使用",
+     "name": "无特殊权限",
+     "why": "纯本地计算，不需要敏感权限"
+    }
+   ],
+   "pkg": "org.fossify.math",
+   "sha256": "",
+   "size": 7047681,
+   "source": "https://github.com/FossifyOrg/Calculator",
+   "version": "1.4.0",
+   "versionCode": 0
+  },
+  {
+   "audience": "开会、上课、采访需要录音留底的人",
+   "category": "工具",
+   "caution": "录音前先试录确认音量；长时间录音注意电量和存储空间，重要录音及时备份。",
+   "collect": "录音只存在本机，不上传",
+   "desc": "开源录音机，录制、播放、裁剪和管理录音文件，可选音质和格式，无广告。",
+   "downloadUrl": "https://github.com/FossifyOrg/Voice-Recorder/releases/download/1.7.5/voicerecorder-22-foss-release.apk",
+   "downloads": 17394,
+   "featured": false,
+   "icon": "录",
+   "id": "fossify-voice-recorder",
+   "name": "Fossify录音机",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "无法录音",
+     "name": "麦克风",
+     "why": "录制声音"
+    },
+    {
+     "ifNot": "后台录音时不易查看和控制",
+     "name": "通知",
+     "why": "录音中显示状态、方便暂停停止"
+    }
+   ],
+   "pkg": "org.fossify.voicerecorder",
+   "sha256": "",
+   "size": 7309028,
+   "source": "https://github.com/FossifyOrg/Voice-Recorder",
+   "version": "1.7.5",
+   "versionCode": 0
+  },
+  {
+   "audience": "随手记事、列清单，不想用带广告云笔记的人",
+   "category": "效率",
+   "caution": "笔记在本机，卸载或换机前先导出备份；没有云同步，多设备不能自动互通。",
+   "collect": "笔记只存在本机，不上传",
+   "desc": "开源速记/备忘录，文字笔记加清单，支持置顶、提醒和导出，无广告。",
+   "downloadUrl": "https://github.com/FossifyOrg/Notes/releases/download/1.7.0/notes-13-foss-release.apk",
+   "downloads": 20270,
+   "featured": false,
+   "icon": "记",
+   "id": "fossify-notes",
+   "name": "Fossify速记",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "提醒不会弹出来",
+     "name": "通知",
+     "why": "笔记提醒到点通知"
+    },
+    {
+     "ifNot": "无法备份迁移笔记",
+     "name": "存储",
+     "why": "导出和导入笔记备份"
+    }
+   ],
+   "pkg": "org.fossify.notes",
+   "sha256": "",
+   "size": 9528948,
+   "source": "https://github.com/FossifyOrg/Notes",
+   "version": "1.7.0",
+   "versionCode": 0
+  },
+  {
+   "audience": "用 QQ、163、Gmail 等邮箱，想摆脱国产邮箱广告的人",
+   "category": "办公",
+   "caution": "QQ、163 邮箱不能直接填登录密码，要先在邮箱网页设置里开启 IMAP 并生成授权码，用授权码登录；新邮件靠定时同步，没有厂商推送通道时可能稍有延迟，注意给后台权限。",
+   "collect": "只连接你自己配置的邮箱服务器，不经第三方中转",
+   "desc": "Thunderbird 团队的开源邮箱客户端，支持多账号 IMAP/POP3、统一收件箱和加密邮件，无广告。",
+   "downloadUrl": "https://github.com/thunderbird/thunderbird-android/releases/download/K9MAIL_26_1/k9mail-26.1.apk",
+   "downloads": 41101,
+   "featured": false,
+   "icon": "邮",
+   "id": "k9-mail",
+   "name": "K-9 Mail（Thunderbird）",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "无法收发邮件",
+     "name": "网络",
+     "why": "连接邮箱服务器收发邮件"
+    },
+    {
+     "ifNot": "收得到但不提醒",
+     "name": "通知",
+     "why": "新邮件提醒"
+    },
+    {
+     "ifNot": "需手动输入完整邮箱地址",
+     "name": "联系人",
+     "why": "写邮件时自动补全收件人"
+    }
+   ],
+   "pkg": "com.fsck.k9",
+   "sha256": "",
+   "size": 11187465,
+   "source": "https://github.com/thunderbird/thunderbird-android",
+   "version": "26.1",
+   "versionCode": 0
+  },
+  {
+   "audience": "想用本地待办管事、不想被云服务和广告绑住的人",
+   "category": "效率",
+   "caution": "这是 F-Droid 版，本地待办为主；提醒要给通知和闹钟权限并允许后台运行，否则到点不响；换机前自己导出备份。",
+   "collect": "F-Droid 版以本地待办为主，数据存在本机",
+   "desc": "开源待办事项应用（F-Droid 版），任务、子任务、重复提醒和日历视图，本地使用。",
+   "downloadUrl": "https://github.com/tasks/tasks/releases/download/15.15/tasks-fdroid-15.15.apk",
+   "downloads": 1793,
+   "featured": false,
+   "icon": "办",
+   "id": "tasks-org",
+   "name": "Tasks.org待办",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "提醒不会弹出来",
+     "name": "通知",
+     "why": "任务到点提醒"
+    },
+    {
+     "ifNot": "提醒可能延迟",
+     "name": "闹钟/精确提醒",
+     "why": "准时触发任务提醒"
+    },
+    {
+     "ifNot": "不能与系统日历联动，待办本身照常用",
+     "name": "日历",
+     "why": "把任务显示到日历（可选）"
+    }
+   ],
+   "pkg": "org.tasks",
+   "sha256": "",
+   "size": 26075590,
+   "source": "https://github.com/tasks/tasks",
+   "version": "15.15",
+   "versionCode": 0
+  },
+  {
+   "audience": "常看 PDF 资料、说明书、电子书的人",
+   "category": "办公",
+   "caution": "这里是 arm64 包，绝大多数近几年手机可用，老旧 32 位机型装不上；只是阅读器，复杂批注编辑功能有限。",
+   "collect": "本地打开 PDF，不上传文档",
+   "desc": "开源 PDF 阅读器，翻页、缩放、搜索、书签和夜间模式，轻量无广告。",
+   "downloadUrl": "https://github.com/mudlej/mj_pdf/releases/download/V3.2.3/mj-pdf-arm64.apk",
+   "downloads": 692,
+   "featured": false,
+   "icon": "阅",
+   "id": "mj-pdf",
+   "name": "MJ PDF阅读器",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "只能通过其他应用分享打开，无法直接浏览文件",
+     "name": "存储/文件访问",
+     "why": "打开手机里的 PDF 文件"
+    }
+   ],
+   "pkg": "com.gitlab.mudlej.MjPdfReader",
+   "sha256": "",
+   "size": 10201020,
+   "source": "https://github.com/mudlej/mj_pdf",
+   "version": "3.2.3",
+   "versionCode": 0
+  },
+  {
+   "audience": "常需扫描合同、票据、证件复印件的用户",
+   "category": "日常应用",
+   "caution": "本包为arm64版，旧32位设备装不上；扫描质量取决于光线和对焦，重要文件请检查每页清晰度。",
+   "collect": "无广告的开源扫描工具，本地处理文档，不必把证件照片上传到云端扫描服务。",
+   "desc": "开源文档扫描应用，拍照后自动裁切、校正并导出为PDF或图片，适合把纸质文件数字化存档。",
+   "downloadUrl": "https://github.com/ethereal-developers/OpenScan/releases/download/v3.1.0/app-arm64-v8a-release.apk",
+   "downloads": 2042,
+   "featured": false,
+   "icon": "扫",
+   "id": "openscan",
+   "name": "OpenScan",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "无法拍照扫描，只能导入已有图片（如支持）",
+     "name": "相机",
+     "why": "拍摄要扫描的纸质文件"
+    },
+    {
+     "ifNot": "扫描结果无法保存到相册或文件",
+     "name": "存储/照片",
+     "why": "保存导出的PDF和扫描图片"
+    }
+   ],
+   "pkg": "com.ethereal.openscan",
+   "sha256": "",
+   "size": 22527345,
+   "source": "https://github.com/Ethereal-Developers/OpenScan",
+   "version": "3.1.0",
+   "versionCode": 0
+  },
+  {
+   "audience": "用墨水屏手机、阅读器上网看文章和小说的用户",
+   "category": "影音阅读",
+   "caution": "本包为arm64版；普通彩屏手机也能装，但优势主要在墨水屏，视频类网页体验有限。",
+   "collect": "墨水屏设备少有的专用浏览器，开源无广告，阅读长文体验远好于普通浏览器。",
+   "desc": "专为墨水屏优化的开源浏览器，支持翻页键、去动画、阅读模式和广告过滤，刷新更省电。",
+   "downloadUrl": "https://github.com/plateaukao/einkbro/releases/download/v16.7.1/app-arm64-v8a-release.apk",
+   "downloads": 3768,
+   "featured": false,
+   "icon": "墨",
+   "id": "einkbro",
+   "name": "EinkBro",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "无法打开任何网页",
+     "name": "网络",
+     "why": "访问网页内容"
+    },
+    {
+     "ifNot": "下载内容无法保存",
+     "name": "存储/照片",
+     "why": "保存下载的文件和图片"
+    }
+   ],
+   "pkg": "info.plateaukao.einkbro",
+   "sha256": "",
+   "size": 4109883,
+   "source": "https://github.com/plateaukao/einkbro",
+   "version": "16.7.1",
+   "versionCode": 0
+  },
+  {
+   "audience": "想整理手机文件、解压压缩包、局域网传文件的用户",
+   "category": "系统工具",
+   "caution": "本包为F-Droid版；删除和移动系统目录文件前务必确认，误删难以恢复。",
+   "collect": "老牌开源文件管理，功能全且不带广告和推广，适合替代厂商臃肿的文件应用。",
+   "desc": "开源文件管理器，支持压缩解压、FTP/SMB、应用管理和多标签浏览，界面简洁无广告。",
+   "downloadUrl": "https://github.com/TeamAmaze/AmazeFileManager/releases/download/v3.11.5/app-fdroid-release.apk",
+   "downloads": 9541,
+   "featured": false,
+   "icon": "夹",
+   "id": "amaze-file-manager",
+   "name": "Amaze文件",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "只能看到应用自己的目录，基本无法管理文件",
+     "name": "存储/所有文件访问",
+     "why": "浏览、移动、删除手机里的文件"
+    },
+    {
+     "ifNot": "点击APK时无法发起安装",
+     "name": "安装未知应用",
+     "why": "通过文件管理器安装APK包"
+    }
+   ],
+   "pkg": "com.amaze.filemanager",
+   "sha256": "",
+   "size": 11996097,
+   "source": "https://github.com/TeamAmaze/AmazeFileManager",
+   "version": "3.11.5",
+   "versionCode": 0
+  },
+  {
+   "audience": "想优化家庭WiFi、排查信号干扰的用户",
+   "category": "系统工具",
+   "caution": "Android系统限制下扫描频率有限，数据刷新可能有延迟；定位权限是系统扫描WiFi的要求。",
+   "collect": "排查家里WiFi卡顿、选路由器信道的实用小工具，开源无广告，体积小。",
+   "desc": "开源WiFi分析工具，显示周边热点信号强度、信道占用和频段分布，帮你选干扰最少的信道。",
+   "downloadUrl": "https://github.com/VREMSoftwareDevelopment/WiFiAnalyzer/releases/download/V3.3.1-F-DROID/WiFiAnalyzer-3.3.1.apk",
+   "downloads": 22621,
+   "featured": false,
+   "icon": "网",
+   "id": "wifi-analyzer",
+   "name": "WiFiAnalyzer",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "无法扫描和显示周边热点列表",
+     "name": "定位",
+     "why": "Android要求有定位权限才能扫描周边WiFi热点"
+    },
+    {
+     "ifNot": "无法显示信号强度与信道图",
+     "name": "WiFi状态",
+     "why": "读取当前连接和热点信号信息"
+    }
+   ],
+   "pkg": "com.vrem.wifianalyzer",
+   "sha256": "",
+   "size": 2080508,
+   "source": "https://github.com/VREMSoftwareDevelopment/WiFiAnalyzer",
+   "version": "3.3.1",
+   "versionCode": 0
+  },
+  {
+   "audience": "想要一款干净、无广告相机的用户",
+   "category": "日常应用",
+   "caution": "功能比厂商相机精简，没有厂商的AI美颜和夜景算法；部分高级功能依赖硬件支持。",
+   "collect": "来自注重隐私的GrapheneOS项目，无广告无追踪，普通安卓手机也可安装使用。",
+   "desc": "GrapheneOS团队开发的开源相机，注重隐私与安全，支持二维码扫描、视频和基础拍摄设置。",
+   "downloadUrl": "https://github.com/GrapheneOS/Camera/releases/download/95/Camera-95.apk",
+   "downloads": 5197,
+   "featured": false,
+   "icon": "相",
+   "id": "grapheneos-camera",
+   "name": "GrapheneOS相机",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "无法拍摄任何照片视频",
+     "name": "相机",
+     "why": "拍照和录像"
+    },
+    {
+     "ifNot": "视频将没有声音",
+     "name": "麦克风",
+     "why": "录制视频时收录声音"
+    },
+    {
+     "ifNot": "拍完无法保存",
+     "name": "存储/照片",
+     "why": "保存拍摄的照片和视频"
+    }
+   ],
+   "pkg": "app.grapheneos.camera",
+   "sha256": "",
+   "size": 3940191,
+   "source": "https://github.com/GrapheneOS/Camera",
+   "version": "95",
+   "versionCode": 0
+  },
+  {
+   "audience": "想认真记账、管理多个账户和预算的用户",
+   "category": "日常应用",
+   "caution": "本包为foss版，体积较大；账本文件请定期备份，换机或误删前先导出。",
+   "collect": "老牌开源记账软件，账本数据在自己手里，不依赖云端账号和广告变现。",
+   "desc": "开源个人财务管理应用，记录收支、账户和预算，数据保存在本地，可与桌面版同步账本。",
+   "downloadUrl": "https://github.com/moneymanagerex/android-money-manager-ex/releases/download/5.6.3/ammx-5.6.3-foss.apk",
+   "downloads": 117,
+   "featured": false,
+   "icon": "账",
+   "id": "money-manager-ex",
+   "name": "MoneyManagerEx",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "账本无法导出备份，换机易丢失",
+     "name": "存储/文件",
+     "why": "保存和备份账本数据库文件"
+    },
+    {
+     "ifNot": "仅本地记账不受影响，云同步不可用",
+     "name": "网络",
+     "why": "如使用云同步功能时同步账本"
+    }
+   ],
+   "pkg": "com.money.manager.ex",
+   "sha256": "",
+   "size": 33072042,
+   "source": "https://github.com/moneymanagerex/android-money-manager-ex",
+   "version": "5.6.3",
+   "versionCode": 0
+  },
+  {
+   "audience": "想要轻量本地笔记、待办清单的用户",
+   "category": "日常应用",
+   "caution": "笔记默认只存本地，卸载或换机前务必先导出备份；无云同步需自己保管备份文件。",
+   "collect": "Notally的活跃分支，无广告无账号，笔记纯本地存储，适合日常速记和清单。",
+   "desc": "开源笔记应用，支持清单、标签、提醒和本地备份，界面简洁，数据保存在本地。",
+   "downloadUrl": "https://github.com/Crustack/NotallyX/releases/download/v7.11.4/NotallyX-7.11.4.apk",
+   "downloads": 4167,
+   "featured": false,
+   "icon": "记",
+   "id": "notallyx",
+   "name": "NotallyX",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "提醒不会弹出",
+     "name": "通知",
+     "why": "到点发送笔记提醒通知"
+    },
+    {
+     "ifNot": "无法备份和恢复笔记",
+     "name": "存储/文件",
+     "why": "导入导出笔记备份"
+    }
+   ],
+   "pkg": "com.philkes.notallyx",
+   "sha256": "",
+   "size": 14621709,
+   "source": "https://github.com/Crustack/NotallyX",
+   "version": "7.11.4",
+   "versionCode": 0
+  },
+  {
+   "audience": "写Markdown笔记、用Nextcloud自托管同步的用户",
+   "category": "日常应用",
+   "caution": "同步需要自备Nextcloud服务器；不用同步时请定期导出备份，防止数据丢失。",
+   "collect": "可自托管同步的开源笔记，不想把笔记交给大厂云服务的用户多一个选择。",
+   "desc": "开源笔记应用，支持Markdown、标签、清单和Nextcloud同步，界面清爽无广告。",
+   "downloadUrl": "https://github.com/quillpad/quillpad/releases/download/v1.5.17/quillpad-1.5.17.apk",
+   "downloads": 1920,
+   "featured": false,
+   "icon": "羽",
+   "id": "quillpad",
+   "name": "Quillpad",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "仅本地使用不受影响，无法同步",
+     "name": "网络",
+     "why": "与Nextcloud服务器同步笔记"
+    },
+    {
+     "ifNot": "提醒不会弹出",
+     "name": "通知",
+     "why": "发送笔记提醒通知"
+    },
+    {
+     "ifNot": "无法备份导出笔记",
+     "name": "存储/文件",
+     "why": "导入导出笔记和附件"
+    }
+   ],
+   "pkg": "io.github.quillpad",
+   "sha256": "",
+   "size": 4560591,
+   "source": "https://github.com/quillpad/quillpad",
+   "version": "1.5.17",
+   "versionCode": 0
+  },
+  {
+   "audience": "听本地有声书、广播剧和课程音频的用户",
+   "category": "影音阅读",
+   "caution": "本包为foss版；需自备有声书文件，应用本身不提供书源；请把整本书文件放同一文件夹便于识别章节。",
+   "collect": "专为有声书优化的开源播放器，foss版不含Firebase等追踪组件，干净省心。",
+   "desc": "开源有声书播放器，支持章节、书签、变速和睡眠定时，播放本地有声书文件。",
+   "downloadUrl": "https://github.com/PaulWoitaschek/Voice/releases/download/26.12.5-5449966/voice-foss-release.apk",
+   "downloads": 3035,
+   "featured": false,
+   "icon": "声",
+   "id": "voice-audiobook",
+   "name": "Voice有声书",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "无法添加和播放本地有声书",
+     "name": "存储/音频",
+     "why": "读取手机里的有声书文件"
+    },
+    {
+     "ifNot": "锁屏和通知栏无法控制播放",
+     "name": "通知",
+     "why": "显示播放控制通知栏"
+    }
+   ],
+   "pkg": "de.ph1b.audiobook",
+   "sha256": "",
+   "size": 11717467,
+   "source": "https://github.com/PaulWoitaschek/Voice",
+   "version": "26.12.5-5449966",
+   "versionCode": 0
+  },
+  {
+   "audience": "听本地音乐文件、想要好看播放界面的用户",
+   "category": "音乐",
+   "caution": "本包为F-Droid版，不含投屏等专有组件；只播放本地文件，不提供在线曲库。",
+   "collect": "颜值和功能兼备的开源本地播放器，无广告，适合管理自己收藏的音乐文件。",
+   "desc": "开源本地音乐播放器，界面精美，支持歌词、均衡器、播放列表和文件夹浏览。",
+   "downloadUrl": "https://github.com/RetroMusicPlayer/RetroMusicPlayer/releases/download/v7.0.3/app-fdroid-release.apk",
+   "downloads": 9614,
+   "featured": false,
+   "icon": "乐",
+   "id": "retro-music",
+   "name": "RetroMusic",
+   "official": false,
+   "permissions": [
+    {
+     "ifNot": "无法扫描和播放本地音乐",
+     "name": "存储/音频",
+     "why": "读取手机里的音乐文件"
+    },
+    {
+     "ifNot": "通知栏和锁屏无法控制播放",
+     "name": "通知",
+     "why": "显示播放控制通知栏"
+    }
+   ],
+   "pkg": "code.name.monkey.retromusic",
+   "sha256": "",
+   "size": 8877695,
+   "source": "https://github.com/RetroMusicPlayer/RetroMusicPlayer",
+   "version": "7.0.3",
+   "versionCode": 0
+  }
+ ],
+ "mirrors": [
+  "https://gh-proxy.com/",
+  "https://gh.llkk.cc/",
+  ""
+ ],
+ "note": "审核标准：只收开源、持续维护、国内正常可用的精品；依赖境外服务、需特殊网络、闭源、广告遥测重的一律不收。微信QQ抖音等闭源热门不在收录范围。",
+ "updated": "2026-12-23",
+ "version": 2
+}
