@@ -395,6 +395,98 @@
       "versionCode": 0
     },
     {
+      "audience": "手机存视频、要万能格式加现代界面的人",
+      "category": "影音阅读",
+      "caution": "仅64位机型（arm64稳定版）。全文件访问可拒绝，拒绝后走分区存储找视频；局域网分享会开HTTP服务，PIN可选，误开可能暴露媒体文件，不用别开；在线字幕搜索会把片名发给境外服务sub.wyzie.io；YouTube播放需另装伴侣应用且国内不可用，不影响本地和局域网播放。项目年轻迭代快，只收稳定版。",
+      "collect": "无广告、无统计SDK（官方包真实解析核实）。播放记录只在本机；字幕搜索时片名发给境外字幕服务，联网串流请求发给你填的服务器。",
+      "desc": "libmpv内核的现代视频播放器：全格式硬/软解、ASS字幕、HDR转SDR、逐帧和缩放手势、播放列表与观看记录，支持SMB/WebDAV/FTP/Jellyfin和局域网分享，无广告。",
+      "downloadUrl": "https://github.com/mpvRex/REX-Player/releases/download/v6.2.0/REX-Player-arm64-v8a-v6.2.0.apk",
+      "downloads": 3863,
+      "featured": false,
+      "icon": "R",
+      "id": "rex-player",
+      "name": "REX Player",
+      "official": false,
+      "permissions": [
+        {
+          "ifNot": "只能播本地文件",
+          "name": "联网",
+          "why": "网络串流、SMB/WebDAV/Jellyfin、更新检查"
+        },
+        {
+          "ifNot": "找不到本地视频",
+          "name": "读取媒体文件",
+          "why": "读取本地视频库"
+        },
+        {
+          "ifNot": "旧系统找不到本地视频",
+          "name": "读取存储（安卓12及以下）",
+          "why": "旧系统读取媒体文件"
+        },
+        {
+          "ifNot": "旧系统部分文件操作受限",
+          "name": "写入存储（安卓9及以下）",
+          "why": "旧系统写文件"
+        },
+        {
+          "ifNot": "走分区存储，任意目录扫不到，不影响正常播放",
+          "name": "全文件访问（敏感，可拒绝）",
+          "why": "扫描任意目录和隐藏文件夹里的视频字幕"
+        },
+        {
+          "ifNot": "切后台可能停播，分享服务中断",
+          "name": "前台服务",
+          "why": "后台播放和局域网分享服务常驻"
+        },
+        {
+          "ifNot": "切后台可能停播",
+          "name": "前台服务-媒体播放",
+          "why": "后台播放视频"
+        },
+        {
+          "ifNot": "同步和分享可能中断",
+          "name": "前台服务-数据同步",
+          "why": "Jellyfin同步和局域网分享"
+        },
+        {
+          "ifNot": "播放中可能息屏",
+          "name": "唤醒锁",
+          "why": "播放时防休眠"
+        },
+        {
+          "ifNot": "局域网功能判断受影响",
+          "name": "查看Wi-Fi状态",
+          "why": "判断局域网连接"
+        },
+        {
+          "ifNot": "网络串流判断受影响",
+          "name": "查看网络状态",
+          "why": "判断网络连接"
+        },
+        {
+          "ifNot": "通知栏看不到播放控制",
+          "name": "通知",
+          "why": "播放控制通知"
+        },
+        {
+          "ifNot": "网络平台视频播不了，本地播放不受影响",
+          "name": "绑定YTDL伴侣（自定义，可选）",
+          "why": "绑定可选的REX Ytdlp伴侣应用播网络视频"
+        },
+        {
+          "ifNot": "无影响",
+          "name": "动态广播保护（自定义）",
+          "why": "AndroidX动态广播保护，无实际数据访问"
+        }
+      ],
+      "pkg": "xyz.mpv.rex",
+      "sha256": "3fe19cabf53adcf0f7bef82f8529ea18c2239119fbcd9f0b14d198c2aaa33cc5",
+      "size": 46584586,
+      "source": "github.com/mpvRex/REX-Player，Apache-2.0，2026-12-31审核官方Release v6.2.0 arm64稳定版，真实解析无广告统计SDK",
+      "version": "6.2.0",
+      "versionCode": 2202
+    },
+    {
       "audience": "经常扫码、怕扫码软件偷数据的人",
       "category": "日常应用",
       "caution": "只能扫码生成，不能付款，付款请用支付软件。",
@@ -1963,6 +2055,6 @@
     ""
   ],
   "note": "审核标准：只收开源、持续维护、国内正常可用的精品；依赖境外服务、需特殊网络、闭源、广告遥测重的一律不收。微信QQ抖音等闭源热门不在收录范围。",
-  "updated": "2026-12-23",
-  "version": 3
+  "updated": "2026-12-31",
+  "version": 4
 }
